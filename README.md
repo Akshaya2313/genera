@@ -1,5 +1,7 @@
 # GENERA
 
+One small act of kindness can make a big difference in someone's life.
+
 GENERA connects community members who need help with essential bills to donors who can sponsor them. The current payment flow is explicitly a sandbox; it does not collect or move real money.
 
 ## Requirements
