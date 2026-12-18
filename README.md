@@ -1,5 +1,8 @@
 # GENERA
 
+**Open the app:** [GENERA live preview](https://insider-million-pierre-guild.trycloudflare.com)  
+This is a temporary preview link. It works only while the app and tunnel are running, and may change.
+
 One small act of kindness can make a big difference in someone's life.
 
 GENERA connects community members who need help with essential bills to donors who can sponsor them. The current payment flow is explicitly a sandbox; it does not collect or move real money.
